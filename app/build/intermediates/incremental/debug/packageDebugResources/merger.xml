@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merger version="3"><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="D:\Android Studio Projects\ShikkoDetector\app\src\main\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main" generated-set="main$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="D:\Android Studio Projects\ShikkoDetector\app\src\main\res"><file name="app_icon" path="D:\Android Studio Projects\ShikkoDetector\app\src\main\res\drawable\app_icon.png" qualifiers="" type="drawable"/><file name="activity_detection" path="D:\Android Studio Projects\ShikkoDetector\app\src\main\res\layout\activity_detection.xml" qualifiers="" type="layout"/><file name="activity_history" path="D:\Android Studio Projects\ShikkoDetector\app\src\main\res\layout\activity_history.xml" qualifiers="" type="layout"/><file name="activity_main" path="D:\Android Studio Projects\ShikkoDetector\app\src\main\res\layout\activity_main.xml" qualifiers="" type="layout"/><file name="item_session" path="D:\Android Studio Projects\ShikkoDetector\app\src\main\res\layout\item_session.xml" qualifiers="" type="layout"/><file name="ic_launcher" path="D:\Android Studio Projects\ShikkoDetector\app\src\main\res\mipmap-hdpi\ic_launcher.png" qualifiers="hdpi-v4" type="mipmap"/><file name="ic_launcher_round" path="D:\Android Studio Projects\ShikkoDetector\app\src\main\res\mipmap-hdpi\ic_launcher_round.png" qualifiers="hdpi-v4" type="mipmap"/><file name="ic_launcher" path="D:\Android Studio Projects\ShikkoDetector\app\src\main\res\mipmap-mdpi\ic_launcher.png" qualifiers="mdpi-v4" type="mipmap"/><file name="ic_launcher_round" path="D:\Android Studio Projects\ShikkoDetector\app\src\main\res\mipmap-mdpi\ic_launcher_round.png" qualifiers="mdpi-v4" type="mipmap"/><file name="ic_launcher" path="D:\Android Studio Projects\ShikkoDetector\app\src\main\res\mipmap-xhdpi\ic_launcher.png" qualifiers="xhdpi-v4" type="mipmap"/><file name="ic_launcher_round" path="D:\Android Studio Projects\ShikkoDetector\app\src\main\res\mipmap-xhdpi\ic_launcher_round.png" qualifiers="xhdpi-v4" type="mipmap"/><file name="ic_launcher" path="D:\Android Studio Projects\ShikkoDetector\app\src\main\res\mipmap-xxhdpi\ic_launcher.png" qualifiers="xxhdpi-v4" type="mipmap"/><file name="ic_launcher_round" path="D:\Android Studio Projects\ShikkoDetector\app\src\main\res\mipmap-xxhdpi\ic_launcher_round.png" qualifiers="xxhdpi-v4" type="mipmap"/><file name="ic_launcher" path="D:\Android Studio Projects\ShikkoDetector\app\src\main\res\mipmap-xxxhdpi\ic_launcher.png" qualifiers="xxxhdpi-v4" type="mipmap"/><file name="ic_launcher_round" path="D:\Android Studio Projects\ShikkoDetector\app\src\main\res\mipmap-xxxhdpi\ic_launcher_round.png" qualifiers="xxxhdpi-v4" type="mipmap"/><file path="D:\Android Studio Projects\ShikkoDetector\app\src\main\res\values\colors.xml" qualifiers=""><color name="indigo_900">#1A237E</color><color name="indigo_800">#283593</color><color name="indigo_700">#303F9F</color><color name="indigo_600">#3949AB</color><color name="indigo_500">#3F51B5</color><color name="indigo_400">#5C6BC0</color><color name="indigo_300">#7986CB</color><color name="indigo_100">#C5CAE9</color><color name="indigo_50">#E8EAF6</color><color name="white">#FFFFFF</color><color name="off_white">#F5F5F5</color><color name="black">#000000</color><color name="dark_surface">#0D0D1A</color><color name="dark_card">#1A1A2E</color><color name="dark_card_2">#16213E</color><color name="correct_green">#4CAF50</color><color name="incorrect_red">#EF5350</color><color name="warning_amber">#FFC107</color><color name="colorPrimary">@color/indigo_700</color><color name="colorPrimaryDark">@color/indigo_900</color><color name="colorAccent">@color/indigo_400</color><color name="colorBackground">@color/dark_surface</color><color name="colorSurface">@color/dark_card</color><color name="colorOnPrimary">@color/white</color><color name="colorOnBackground">@color/white</color></file><file path="D:\Android Studio Projects\ShikkoDetector\app\src\main\res\values\dimens.xml" qualifiers=""><dimen name="screen_margin">20dp</dimen><dimen name="card_padding">20dp</dimen><dimen name="card_radius">12dp</dimen><dimen name="stat_number_size">32sp</dimen><dimen name="stat_label_size">11sp</dimen><dimen name="section_spacing">24dp</dimen></file><file path="D:\Android Studio Projects\ShikkoDetector\app\src\main\res\values\strings.xml" qualifiers=""><string name="app_name">Shikko</string><string name="tagline">膝行 · Knee Walking Trainer</string><string name="start_session">START SESSION</string><string name="stop_session">STOP SESSION</string><string name="view_history">HISTORY</string><string name="camera_permission_required">Camera permission is required for pose detection.</string><string name="no_sessions">No training sessions yet.\nStart your first session!</string></file><file path="D:\Android Studio Projects\ShikkoDetector\app\src\main\res\values\themes.xml" qualifiers=""><style name="Theme.ShikkoDetector" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/indigo_700</item>
+        <item name="colorPrimaryVariant">@color/indigo_900</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/indigo_400</item>
+        <item name="colorSecondaryVariant">@color/indigo_300</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:colorBackground">@color/dark_surface</item>
+        <item name="colorSurface">@color/dark_card</item>
+        <item name="colorOnSurface">@color/white</item>
+        <item name="android:statusBarColor">@color/indigo_900</item>
+        <item name="android:navigationBarColor">@color/dark_surface</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:fontFamily">sans-serif-light</item>
+    </style><style name="TextAppearance.Shikko.Display" parent="TextAppearance.MaterialComponents.Headline4">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:fontFamily">sans-serif-thin</item>
+        <item name="android:letterSpacing">0.1</item>
+    </style><style name="TextAppearance.Shikko.Headline" parent="TextAppearance.MaterialComponents.Headline6">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:fontFamily">sans-serif-light</item>
+        <item name="android:letterSpacing">0.05</item>
+    </style><style name="TextAppearance.Shikko.Body" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:textColor">@color/indigo_100</item>
+    </style><style name="TextAppearance.Shikko.Caption" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textColor">@color/indigo_300</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:textAllCaps">true</item>
+    </style><style name="Widget.Shikko.Button.Primary" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/indigo_600</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="cornerRadius">4dp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style><style name="Widget.Shikko.Button.Outline" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/indigo_400</item>
+        <item name="android:textColor">@color/indigo_300</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="cornerRadius">4dp</item>
+    </style><style name="Widget.Shikko.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/dark_card</item>
+        <item name="cardElevation">0dp</item>
+        <item name="cardCornerRadius">12dp</item>
+        <item name="contentPadding">16dp</item>
+    </style></file></source></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="D:\Android Studio Projects\ShikkoDetector\app\src\debug\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug" generated-set="debug$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="D:\Android Studio Projects\ShikkoDetector\app\src\debug\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="D:\Android Studio Projects\ShikkoDetector\app\build\generated\res\resValues\debug"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated" generated-set="generated$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="D:\Android Studio Projects\ShikkoDetector\app\build\generated\res\resValues\debug"/></dataSet><mergedItems/></merger>

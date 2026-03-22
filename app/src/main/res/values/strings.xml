@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Shikko</string>
+    <string name="tagline">膝行 · Knee Walking Trainer</string>
+    <string name="start_session">START SESSION</string>
+    <string name="stop_session">STOP SESSION</string>
+    <string name="view_history">HISTORY</string>
+    <string name="camera_permission_required">Camera permission is required for pose detection.</string>
+    <string name="no_sessions">No training sessions yet.\nStart your first session!</string>
+</resources>

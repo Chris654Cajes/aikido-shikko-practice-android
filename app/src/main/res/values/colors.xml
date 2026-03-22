@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand palette -->
+    <color name="indigo_900">#1A237E</color>
+    <color name="indigo_800">#283593</color>
+    <color name="indigo_700">#303F9F</color>
+    <color name="indigo_600">#3949AB</color>
+    <color name="indigo_500">#3F51B5</color>
+    <color name="indigo_400">#5C6BC0</color>
+    <color name="indigo_300">#7986CB</color>
+    <color name="indigo_100">#C5CAE9</color>
+    <color name="indigo_50">#E8EAF6</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="off_white">#F5F5F5</color>
+    <color name="black">#000000</color>
+    <color name="dark_surface">#0D0D1A</color>
+    <color name="dark_card">#1A1A2E</color>
+    <color name="dark_card_2">#16213E</color>
+
+    <color name="correct_green">#4CAF50</color>
+    <color name="incorrect_red">#EF5350</color>
+    <color name="warning_amber">#FFC107</color>
+
+    <!-- Status bar / navigation -->
+    <color name="colorPrimary">@color/indigo_700</color>
+    <color name="colorPrimaryDark">@color/indigo_900</color>
+    <color name="colorAccent">@color/indigo_400</color>
+    <color name="colorBackground">@color/dark_surface</color>
+    <color name="colorSurface">@color/dark_card</color>
+    <color name="colorOnPrimary">@color/white</color>
+    <color name="colorOnBackground">@color/white</color>
+</resources>

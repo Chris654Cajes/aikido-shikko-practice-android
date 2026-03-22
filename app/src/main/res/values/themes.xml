@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ShikkoDetector" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/indigo_700</item>
+        <item name="colorPrimaryVariant">@color/indigo_900</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/indigo_400</item>
+        <item name="colorSecondaryVariant">@color/indigo_300</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:colorBackground">@color/dark_surface</item>
+        <item name="colorSurface">@color/dark_card</item>
+        <item name="colorOnSurface">@color/white</item>
+        <item name="android:statusBarColor">@color/indigo_900</item>
+        <item name="android:navigationBarColor">@color/dark_surface</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:fontFamily">sans-serif-light</item>
+    </style>
+
+    <style name="TextAppearance.Shikko.Display" parent="TextAppearance.MaterialComponents.Headline4">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:fontFamily">sans-serif-thin</item>
+        <item name="android:letterSpacing">0.1</item>
+    </style>
+
+    <style name="TextAppearance.Shikko.Headline" parent="TextAppearance.MaterialComponents.Headline6">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:fontFamily">sans-serif-light</item>
+        <item name="android:letterSpacing">0.05</item>
+    </style>
+
+    <style name="TextAppearance.Shikko.Body" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:textColor">@color/indigo_100</item>
+    </style>
+
+    <style name="TextAppearance.Shikko.Caption" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textColor">@color/indigo_300</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <style name="Widget.Shikko.Button.Primary" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/indigo_600</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="cornerRadius">4dp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="Widget.Shikko.Button.Outline" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/indigo_400</item>
+        <item name="android:textColor">@color/indigo_300</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="cornerRadius">4dp</item>
+    </style>
+
+    <style name="Widget.Shikko.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/dark_card</item>
+        <item name="cardElevation">0dp</item>
+        <item name="cardCornerRadius">12dp</item>
+        <item name="contentPadding">16dp</item>
+    </style>
+</resources>

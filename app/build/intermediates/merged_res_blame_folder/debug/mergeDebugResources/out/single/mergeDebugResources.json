@@ -1,0 +1,62 @@
+[
+    {
+        "merged": "com.shikko.detector.app-debug-62:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.shikko.detector.app-main-64:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.shikko.detector.app-debug-62:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.shikko.detector.app-main-64:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.shikko.detector.app-debug-62:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.shikko.detector.app-main-64:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.shikko.detector.app-debug-62:/layout_item_session.xml.flat",
+        "source": "com.shikko.detector.app-main-64:/layout/item_session.xml"
+    },
+    {
+        "merged": "com.shikko.detector.app-debug-62:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.shikko.detector.app-main-64:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.shikko.detector.app-debug-62:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.shikko.detector.app-main-64:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.shikko.detector.app-debug-62:/layout_activity_main.xml.flat",
+        "source": "com.shikko.detector.app-main-64:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.shikko.detector.app-debug-62:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.shikko.detector.app-main-64:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.shikko.detector.app-debug-62:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.shikko.detector.app-main-64:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.shikko.detector.app-debug-62:/layout_activity_detection.xml.flat",
+        "source": "com.shikko.detector.app-main-64:/layout/activity_detection.xml"
+    },
+    {
+        "merged": "com.shikko.detector.app-debug-62:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.shikko.detector.app-main-64:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.shikko.detector.app-debug-62:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.shikko.detector.app-main-64:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.shikko.detector.app-debug-62:/drawable_app_icon.png.flat",
+        "source": "com.shikko.detector.app-main-64:/drawable/app_icon.png"
+    },
+    {
+        "merged": "com.shikko.detector.app-debug-62:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.shikko.detector.app-main-64:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.shikko.detector.app-debug-62:/layout_activity_history.xml.flat",
+        "source": "com.shikko.detector.app-main-64:/layout/activity_history.xml"
+    }
+]

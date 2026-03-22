@@ -1,0 +1,12 @@
+D:\Android Studio Projects\ShikkoDetector\app\src\main\java\com\shikko\detector\ui\DetectionViewModel.kt
+D:\Android Studio Projects\ShikkoDetector\app\src\main\java\com\shikko\detector\ui\MainActivity.kt
+D:\Android Studio Projects\ShikkoDetector\app\src\main\java\com\shikko\detector\ml\ShikkoAnalyzer.kt
+D:\Android Studio Projects\ShikkoDetector\app\src\main\java\com\shikko\detector\data\ShikkoDatabase.kt
+D:\Android Studio Projects\ShikkoDetector\app\src\main\java\com\shikko\detector\data\ShikkoRepository.kt
+D:\Android Studio Projects\ShikkoDetector\app\src\main\java\com\shikko\detector\data\ShikkoDao.kt
+D:\Android Studio Projects\ShikkoDetector\app\src\main\java\com\shikko\detector\ui\HistoryActivity.kt
+D:\Android Studio Projects\ShikkoDetector\app\src\main\java\com\shikko\detector\data\ShikkoSession.kt
+D:\Android Studio Projects\ShikkoDetector\app\src\main\java\com\shikko\detector\ui\DetectionActivity.kt
+D:\Android Studio Projects\ShikkoDetector\app\src\main\java\com\shikko\detector\ui\ShikkoViewModelFactory.kt
+D:\Android Studio Projects\ShikkoDetector\app\src\main\java\com\shikko\detector\ui\PoseOverlayView.kt
+D:\Android Studio Projects\ShikkoDetector\app\src\main\java\com\shikko\detector\ui\HistoryViewModel.kt

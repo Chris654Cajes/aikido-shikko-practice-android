@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/dark_surface">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@color/dark_card"
+        android:padding="16dp"
+        android:gravity="center_vertical"
+        android:elevation="4dp">
+
+        <TextView
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="←"
+            android:textColor="@color/white"
+            android:textSize="22sp"
+            android:padding="4dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:layout_marginEnd="16dp"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="TRAINING HISTORY"
+            android:textColor="@color/white"
+            android:textSize="14sp"
+            android:letterSpacing="0.15"
+            android:fontFamily="sans-serif-light"/>
+    </LinearLayout>
+
+    <!-- Stats Summary Strip -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/indigo_900"
+        android:scrollbars="none">
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="16dp">
+
+            <!-- Total Sessions -->
+            <LinearLayout android:layout_width="88dp" android:layout_height="wrap_content"
+                android:orientation="vertical" android:gravity="center" android:layout_marginEnd="8dp">
+                <TextView android:id="@+id/tvStatSessions"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="0" android:textColor="@color/white" android:textSize="24sp"
+                    android:fontFamily="sans-serif-thin"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="SESSIONS" android:textColor="@color/indigo_300"
+                    android:textSize="9sp" android:letterSpacing="0.08"/>
+            </LinearLayout>
+
+            <View android:layout_width="1dp" android:layout_height="match_parent"
+                android:background="#33FFFFFF" android:layout_marginEnd="8dp"/>
+
+            <!-- Correct -->
+            <LinearLayout android:layout_width="88dp" android:layout_height="wrap_content"
+                android:orientation="vertical" android:gravity="center" android:layout_marginEnd="8dp">
+                <TextView android:id="@+id/tvStatCorrect"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="0" android:textColor="@color/correct_green" android:textSize="24sp"
+                    android:fontFamily="sans-serif-thin"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="CORRECT" android:textColor="@color/indigo_300"
+                    android:textSize="9sp" android:letterSpacing="0.08"/>
+            </LinearLayout>
+
+            <View android:layout_width="1dp" android:layout_height="match_parent"
+                android:background="#33FFFFFF" android:layout_marginEnd="8dp"/>
+
+            <!-- Accuracy -->
+            <LinearLayout android:layout_width="88dp" android:layout_height="wrap_content"
+                android:orientation="vertical" android:gravity="center" android:layout_marginEnd="8dp">
+                <TextView android:id="@+id/tvStatAccuracy"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="0%" android:textColor="@color/indigo_400" android:textSize="24sp"
+                    android:fontFamily="sans-serif-thin"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="ACCURACY" android:textColor="@color/indigo_300"
+                    android:textSize="9sp" android:letterSpacing="0.08"/>
+            </LinearLayout>
+
+            <View android:layout_width="1dp" android:layout_height="match_parent"
+                android:background="#33FFFFFF" android:layout_marginEnd="8dp"/>
+
+            <!-- Avg Score -->
+            <LinearLayout android:layout_width="88dp" android:layout_height="wrap_content"
+                android:orientation="vertical" android:gravity="center" android:layout_marginEnd="8dp">
+                <TextView android:id="@+id/tvStatAvgScore"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="0%" android:textColor="@color/white" android:textSize="24sp"
+                    android:fontFamily="sans-serif-thin"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="AVG SCORE" android:textColor="@color/indigo_300"
+                    android:textSize="9sp" android:letterSpacing="0.08"/>
+            </LinearLayout>
+
+            <View android:layout_width="1dp" android:layout_height="match_parent"
+                android:background="#33FFFFFF" android:layout_marginEnd="8dp"/>
+
+            <!-- Time -->
+            <LinearLayout android:layout_width="88dp" android:layout_height="wrap_content"
+                android:orientation="vertical" android:gravity="center">
+                <TextView android:id="@+id/tvStatTime"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="0m" android:textColor="@color/white" android:textSize="24sp"
+                    android:fontFamily="sans-serif-thin"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="PRACTICE" android:textColor="@color/indigo_300"
+                    android:textSize="9sp" android:letterSpacing="0.08"/>
+            </LinearLayout>
+
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- Session list -->
+    <TextView
+        android:id="@+id/tvEmpty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="No sessions yet.\nStart training to see your history here."
+        android:textColor="@color/indigo_300"
+        android:textSize="14sp"
+        android:fontFamily="sans-serif-light"
+        android:gravity="center"
+        android:padding="48dp"
+        android:visibility="gone"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerSessions"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="12dp"
+        android:clipToPadding="false"/>
+
+</LinearLayout>
